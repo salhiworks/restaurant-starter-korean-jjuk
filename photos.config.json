@@ -1,0 +1,485 @@
+{
+ "note": "Crops for scripts/process-photos.mjs. Masters live outside git in masters/korean-jjuk (see PHOTOS.md). Every photo here was generated with AI on the owner's Higgsfield account; a real restaurant replaces them with its own.",
+ "photos": [
+  {
+   "name": "pull-wide",
+   "master": "generated/pull-wide-cut",
+   "ratio": "48:13",
+   "width": 2560,
+   "widths": [
+    640,
+    960,
+    1280,
+    1920,
+    2560
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0.004,
+   "alt": "A Korean mozzarella corn dog pulled apart sideways, with long strands of melted cheese between the two halves"
+  },
+  {
+   "name": "pull-tall",
+   "master": "generated/pull-tall-cut",
+   "ratio": "18:50",
+   "width": 900,
+   "widths": [
+    360,
+    540,
+    720,
+    900
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0.004,
+   "alt": "A Korean mozzarella corn dog pulled apart from top to bottom, with long strands of melted cheese between the two halves"
+  },
+  {
+   "name": "mozzarella",
+   "master": "generated/mozzarella-cut",
+   "ratio": "3:8",
+   "width": 720,
+   "widths": [
+    160,
+    240,
+    360,
+    540,
+    720
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0.004,
+   "alt": "A mozzarella corn dog on a stick, golden panko crust rolled in sugar",
+   "anchor": "bottom"
+  },
+  {
+   "name": "half-half",
+   "master": "generated/half-half-cut",
+   "ratio": "3:8",
+   "width": 720,
+   "widths": [
+    160,
+    240,
+    360,
+    540,
+    720
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0.004,
+   "alt": "A corn dog cut open lengthwise: mozzarella on top, a beef frank below, with ketchup and mustard",
+   "anchor": "bottom"
+  },
+  {
+   "name": "potato",
+   "master": "generated/potato-cut",
+   "ratio": "3:8",
+   "width": 720,
+   "widths": [
+    160,
+    240,
+    360,
+    540,
+    720
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0.004,
+   "alt": "A corn dog covered in fried potato cubes",
+   "anchor": "bottom"
+  },
+  {
+   "name": "ramyeon",
+   "master": "generated/ramyeon-cut",
+   "ratio": "3:8",
+   "width": 720,
+   "widths": [
+    160,
+    240,
+    360,
+    540,
+    720
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0.004,
+   "alt": "A corn dog coated in crushed ramyeon noodles",
+   "anchor": "bottom"
+  },
+  {
+   "name": "squid-ink",
+   "master": "generated/squid-ink-cut",
+   "ratio": "3:8",
+   "width": 720,
+   "widths": [
+    160,
+    240,
+    360,
+    540,
+    720
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0.004,
+   "alt": "A black squid ink corn dog with a bite taken out and mozzarella inside",
+   "anchor": "bottom"
+  },
+  {
+   "name": "box",
+   "master": "generated/box-cut",
+   "ratio": "1:1",
+   "width": 1100,
+   "widths": [
+    240,
+    360,
+    540,
+    800,
+    1100
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0.004,
+   "alt": "A black box with three corn dogs and two cups of dip"
+  },
+  {
+   "name": "tteokbokki",
+   "master": "generated/tteokbokki-cut",
+   "ratio": "1:1",
+   "width": 1400,
+   "widths": [
+    240,
+    360,
+    540,
+    800,
+    1100,
+    1400
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0.004,
+   "alt": "A round steel pan of red tteokbokki with fish cake, egg and scallion"
+  },
+  {
+   "name": "rose",
+   "master": "generated/rose-cut",
+   "ratio": "1:1",
+   "width": 1100,
+   "widths": [
+    240,
+    360,
+    540,
+    800,
+    1100
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0.004,
+   "alt": "A round black pan of rosé tteokbokki with bacon and browned mozzarella"
+  },
+  {
+   "name": "soy",
+   "master": "generated/soy-cut",
+   "ratio": "1:1",
+   "width": 1100,
+   "widths": [
+    240,
+    360,
+    540,
+    800,
+    1100
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0.004,
+   "alt": "A round brass pan of soy tteokbokki with beef, mushrooms and peppers"
+  },
+  {
+   "name": "gimbap-bulgogi",
+   "master": "generated/gimbap-bulgogi-cut",
+   "ratio": "15:4",
+   "width": 2200,
+   "widths": [
+    480,
+    720,
+    1080,
+    1600,
+    2200
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0.004,
+   "alt": "A bulgogi gimbap roll cut into ten slices"
+  },
+  {
+   "name": "gimbap-tuna",
+   "master": "generated/gimbap-tuna-cut",
+   "ratio": "15:4",
+   "width": 2200,
+   "widths": [
+    480,
+    720,
+    1080,
+    1600,
+    2200
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0.004,
+   "alt": "A tuna gimbap roll with perilla leaf, cut into ten slices"
+  },
+  {
+   "name": "mandu-pork",
+   "master": "generated/mandu-pork-cut",
+   "ratio": "1:1",
+   "width": 1100,
+   "widths": [
+    240,
+    360,
+    540,
+    800,
+    1100
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0.004,
+   "alt": "Six steamed pork mandu in a bamboo steamer with soy dip"
+  },
+  {
+   "name": "mandu-kimchi",
+   "master": "generated/mandu-kimchi-cut",
+   "ratio": "1:1",
+   "width": 1100,
+   "widths": [
+    240,
+    360,
+    540,
+    800,
+    1100
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0.004,
+   "alt": "Seven pan-fried kimchi mandu in an iron pan"
+  },
+  {
+   "name": "chicken-yangnyeom",
+   "master": "generated/chicken-yangnyeom-cut",
+   "ratio": "4:5",
+   "width": 1100,
+   "widths": [
+    240,
+    360,
+    540,
+    800,
+    1100
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0.004,
+   "alt": "A yellow cup of boneless chicken in sticky red yangnyeom sauce with peanuts",
+   "anchor": "bottom"
+  },
+  {
+   "name": "chicken-soy",
+   "master": "generated/chicken-soy-cut",
+   "ratio": "4:5",
+   "width": 1100,
+   "widths": [
+    240,
+    360,
+    540,
+    800,
+    1100
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0.004,
+   "alt": "A yellow cup of soy garlic chicken with fried garlic and green chili",
+   "anchor": "bottom"
+  },
+  {
+   "name": "chicken-plain",
+   "master": "generated/chicken-plain-cut",
+   "ratio": "4:5",
+   "width": 1100,
+   "widths": [
+    240,
+    360,
+    540,
+    800,
+    1100
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0.004,
+   "alt": "A yellow cup of plain fried chicken with pickled radish",
+   "anchor": "bottom"
+  },
+  {
+   "name": "fishcake",
+   "master": "generated/fishcake-cut",
+   "ratio": "9:2",
+   "width": 2200,
+   "widths": [
+    480,
+    720,
+    1080,
+    1600,
+    2200
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0.004,
+   "alt": "A folded fish cake skewer with scallion and chili"
+  },
+  {
+   "name": "sotteok",
+   "master": "generated/sotteok-cut",
+   "ratio": "9:2",
+   "width": 2200,
+   "widths": [
+    480,
+    720,
+    1080,
+    1600,
+    2200
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0.004,
+   "alt": "A skewer of sausages and rice cakes with a red glaze and mustard"
+  },
+  {
+   "name": "dakkochi",
+   "master": "generated/dakkochi-cut",
+   "ratio": "9:2",
+   "width": 2200,
+   "widths": [
+    480,
+    720,
+    1080,
+    1600,
+    2200
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0.004,
+   "alt": "A chicken and scallion skewer with a soy glaze"
+  },
+  {
+   "name": "hotteok",
+   "master": "generated/hotteok-cut",
+   "ratio": "1:1",
+   "width": 1100,
+   "widths": [
+    240,
+    360,
+    540,
+    800,
+    1100
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0.004,
+   "alt": "A hotteok pancake torn open, with brown sugar syrup and nuts running out"
+  },
+  {
+   "name": "bungeoppang",
+   "master": "generated/bungeoppang-cut",
+   "ratio": "4:3",
+   "width": 1400,
+   "widths": [
+    240,
+    360,
+    540,
+    800,
+    1100,
+    1400
+   ],
+   "avif": true,
+   "alpha": true,
+   "pad": 0.004,
+   "alt": "Three fish-shaped bungeoppang, one with its tail off to show the red bean"
+  },
+  {
+   "name": "yuja",
+   "master": "generated/yuja",
+   "ratio": "2:3",
+   "width": 900,
+   "widths": [
+    240,
+    360,
+    540,
+    900
+   ],
+   "avif": true,
+   "alt": "A clear cup of yuja soda with ice, citrus peel and mint"
+  },
+  {
+   "name": "banana",
+   "master": "generated/banana",
+   "ratio": "2:3",
+   "width": 900,
+   "widths": [
+    240,
+    360,
+    540,
+    900
+   ],
+   "avif": true,
+   "alt": "A clear cup of iced banana milk"
+  },
+  {
+   "name": "sikhye",
+   "master": "generated/sikhye",
+   "ratio": "2:3",
+   "width": 900,
+   "widths": [
+    240,
+    360,
+    540,
+    900
+   ],
+   "avif": true,
+   "alt": "A clear cup of sikhye with rice grains and pine nuts"
+  },
+  {
+   "name": "stall",
+   "master": "generated/stall",
+   "ratio": "4:3",
+   "position": "left",
+   "width": 1600,
+   "widths": [
+    480,
+    800,
+    1200,
+    1600
+   ],
+   "avif": true,
+   "alt": "A street food stall at night under an orange tarp: two cooks, a pan of tteokbokki and a rack of corn dogs"
+  },
+  {
+   "name": "batter",
+   "master": "generated/batter",
+   "ratio": "3:2",
+   "width": 1600,
+   "widths": [
+    480,
+    800,
+    1200,
+    1600
+   ],
+   "avif": true,
+   "alt": "A battered corn dog being rolled in panko crumbs, with potato cubes in the next tray"
+  },
+  {
+   "name": "share",
+   "master": "generated/pull-wide",
+   "ratio": "40:21",
+   "position": "centre",
+   "width": 1200,
+   "widths": [],
+   "alt": "A Korean mozzarella corn dog pulled apart, with long strands of melted cheese"
+  }
+ ]
+}

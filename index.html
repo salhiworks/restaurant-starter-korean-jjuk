@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- These words match the content defaults (src/content/schema.ts) and the restaurant's settings.
+         A real restaurant changes them here once, before its first deploy (CUSTOMIZE.md). -->
+    <title>Jjuk — Korean street food in Tarp Alley, Atlanta</title>
+    <meta name="description" content="Korean corn dogs with a very long cheese pull, tteokbokki, gimbap and fried chicken cups from a stall in Tarp Alley, Atlanta. Order online for pickup or delivery.">
+    <meta name="theme-color" content="#8ad4f5">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Jjuk">
+    <meta property="og:title" content="Jjuk — the sound of cheese that won’t let go">
+    <meta property="og:description" content="Korean corn dogs, tteokbokki, gimbap and fried chicken cups in Tarp Alley, Atlanta. Order online for pickup or delivery.">
+    <meta property="og:image" content="/photos/share.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="A Korean mozzarella corn dog pulled apart, with long strands of melted cheese between the halves">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <!-- The pull at the top of the home page is the largest picture: fetch the one this screen shows first. -->
+    <link rel="preload" as="image" type="image/avif" media="(min-width: 720px)" crossorigin="anonymous" href="/photos/pull-wide.1920w.avif" imagesrcset="/photos/pull-wide.640w.avif 640w, /photos/pull-wide.960w.avif 960w, /photos/pull-wide.1280w.avif 1280w, /photos/pull-wide.1920w.avif 1920w, /photos/pull-wide.2560w.avif 2560w" imagesizes="(min-width: 900px) max(122vw, 900px), 158vw" fetchpriority="high">
+    <link rel="preload" as="image" type="image/avif" media="(max-width: 719px)" crossorigin="anonymous" href="/photos/pull-tall.720w.avif" imagesrcset="/photos/pull-tall.360w.avif 360w, /photos/pull-tall.540w.avif 540w, /photos/pull-tall.720w.avif 720w, /photos/pull-tall.900w.avif 900w" imagesizes="62vw" fetchpriority="high">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Jjuk",
+        "servesCuisine": ["Korean", "Street food"],
+        "telephone": "+1-404-555-0158",
+        "email": "hello@jjuk.example",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "88 Tarp Alley",
+          "addressLocality": "Atlanta",
+          "addressRegion": "GA",
+          "postalCode": "30312",
+          "addressCountry": "US"
+        },
+        "acceptsReservations": false,
+        "hasMenu": "/#menu"
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

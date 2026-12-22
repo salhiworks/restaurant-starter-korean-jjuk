@@ -1,0 +1,195 @@
+{
+  "photos/pull-wide.png": [
+    640,
+    960,
+    1280,
+    1920,
+    2560
+  ],
+  "photos/pull-tall.png": [
+    360,
+    540,
+    720,
+    900
+  ],
+  "photos/mozzarella.png": [
+    160,
+    240,
+    360,
+    540,
+    720
+  ],
+  "photos/half-half.png": [
+    160,
+    240,
+    360,
+    540,
+    720
+  ],
+  "photos/potato.png": [
+    160,
+    240,
+    360,
+    540,
+    720
+  ],
+  "photos/ramyeon.png": [
+    160,
+    240,
+    360,
+    540,
+    720
+  ],
+  "photos/squid-ink.png": [
+    160,
+    240,
+    360,
+    540,
+    720
+  ],
+  "photos/box.png": [
+    240,
+    360,
+    540,
+    800,
+    1100
+  ],
+  "photos/tteokbokki.png": [
+    240,
+    360,
+    540,
+    800,
+    1100,
+    1400
+  ],
+  "photos/rose.png": [
+    240,
+    360,
+    540,
+    800,
+    1100
+  ],
+  "photos/soy.png": [
+    240,
+    360,
+    540,
+    800,
+    1100
+  ],
+  "photos/gimbap-bulgogi.png": [
+    480,
+    720,
+    1080,
+    1600,
+    2200
+  ],
+  "photos/gimbap-tuna.png": [
+    480,
+    720,
+    1080,
+    1600,
+    2200
+  ],
+  "photos/mandu-pork.png": [
+    240,
+    360,
+    540,
+    800,
+    1100
+  ],
+  "photos/mandu-kimchi.png": [
+    240,
+    360,
+    540,
+    800,
+    1100
+  ],
+  "photos/chicken-yangnyeom.png": [
+    240,
+    360,
+    540,
+    800,
+    1100
+  ],
+  "photos/chicken-soy.png": [
+    240,
+    360,
+    540,
+    800,
+    1100
+  ],
+  "photos/chicken-plain.png": [
+    240,
+    360,
+    540,
+    800,
+    1100
+  ],
+  "photos/fishcake.png": [
+    480,
+    720,
+    1080,
+    1600,
+    2200
+  ],
+  "photos/sotteok.png": [
+    480,
+    720,
+    1080,
+    1600,
+    2200
+  ],
+  "photos/dakkochi.png": [
+    480,
+    720,
+    1080,
+    1600,
+    2200
+  ],
+  "photos/hotteok.png": [
+    240,
+    360,
+    540,
+    800,
+    1100
+  ],
+  "photos/bungeoppang.png": [
+    240,
+    360,
+    540,
+    800,
+    1100,
+    1400
+  ],
+  "photos/yuja.jpg": [
+    240,
+    360,
+    540,
+    900
+  ],
+  "photos/banana.jpg": [
+    240,
+    360,
+    540,
+    900
+  ],
+  "photos/sikhye.jpg": [
+    240,
+    360,
+    540,
+    900
+  ],
+  "photos/stall.jpg": [
+    480,
+    800,
+    1200,
+    1600
+  ],
+  "photos/batter.jpg": [
+    480,
+    800,
+    1200,
+    1600
+  ],
+  "photos/share.jpg": []
+}

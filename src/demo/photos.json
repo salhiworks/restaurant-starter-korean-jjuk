@@ -1,0 +1,28 @@
+{
+  "items": {
+    "Mozzarella dog 치즈 핫도그": "photos/mozzarella.png",
+    "Half & half dog 반반 핫도그": "photos/half-half.png",
+    "Potato dog 감자 핫도그": "photos/potato.png",
+    "Ramyeon dog 라면 핫도그": "photos/ramyeon.png",
+    "Squid ink dog 먹물 핫도그": "photos/squid-ink.png",
+    "Three-dog box 핫도그 세트": "photos/box.png",
+    "Tteokbokki 떡볶이": "photos/tteokbokki.png",
+    "Rosé tteokbokki 로제 떡볶이": "photos/rose.png",
+    "Soy tteokbokki 간장 떡볶이": "photos/soy.png",
+    "Bulgogi gimbap 불고기 김밥": "photos/gimbap-bulgogi.png",
+    "Tuna mayo gimbap 참치 김밥": "photos/gimbap-tuna.png",
+    "Pork mandu 고기만두": "photos/mandu-pork.png",
+    "Kimchi mandu 김치만두": "photos/mandu-kimchi.png",
+    "Yangnyeom chicken 양념치킨": "photos/chicken-yangnyeom.png",
+    "Soy garlic chicken 간장치킨": "photos/chicken-soy.png",
+    "Plain fried chicken 후라이드치킨": "photos/chicken-plain.png",
+    "Fish cake skewer 어묵꼬치": "photos/fishcake.png",
+    "Sotteok sotteok 소떡소떡": "photos/sotteok.png",
+    "Chicken skewer 닭꼬치": "photos/dakkochi.png",
+    "Hotteok 호떡": "photos/hotteok.png",
+    "Bungeoppang 붕어빵": "photos/bungeoppang.png",
+    "Yuja ade 유자에이드": "photos/yuja.jpg",
+    "Banana milk 바나나우유": "photos/banana.jpg",
+    "Sikhye 식혜": "photos/sikhye.jpg"
+  }
+}

@@ -1,0 +1,2170 @@
+{
+  "format": "restaurant-engine-demo-fixture@1",
+  "source": "Snapshot of restaurant_admin_get_menu / _get_settings / _get_configuration from a local engine database configured by scripts/snapshot-fixture.mjs (fictional data).",
+  "menu": {
+    "locale": "en-US",
+    "currency": "USD",
+    "exponent": 2,
+    "revision": 1,
+    "timeZone": "America/New_York",
+    "allergens": [
+      {
+        "code": "gluten",
+        "label": "Cereals containing gluten",
+        "usedBy": 24,
+        "builtin": true
+      },
+      {
+        "code": "crustaceans",
+        "label": "Crustaceans",
+        "usedBy": 11,
+        "builtin": true
+      },
+      {
+        "code": "eggs",
+        "label": "Eggs",
+        "usedBy": 18,
+        "builtin": true
+      },
+      {
+        "code": "fish",
+        "label": "Fish",
+        "usedBy": 6,
+        "builtin": true
+      },
+      {
+        "code": "peanuts",
+        "label": "Peanuts",
+        "usedBy": 2,
+        "builtin": true
+      },
+      {
+        "code": "soybeans",
+        "label": "Soybeans",
+        "usedBy": 21,
+        "builtin": true
+      },
+      {
+        "code": "milk",
+        "label": "Milk",
+        "usedBy": 16,
+        "builtin": true
+      },
+      {
+        "code": "nuts",
+        "label": "Tree nuts",
+        "usedBy": 1,
+        "builtin": true
+      },
+      {
+        "code": "celery",
+        "label": "Celery",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "mustard",
+        "label": "Mustard",
+        "usedBy": 10,
+        "builtin": true
+      },
+      {
+        "code": "sesame",
+        "label": "Sesame",
+        "usedBy": 12,
+        "builtin": true
+      },
+      {
+        "code": "sulphites",
+        "label": "Sulphur dioxide and sulphites",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "lupin",
+        "label": "Lupin",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "molluscs",
+        "label": "Molluscs",
+        "usedBy": 6,
+        "builtin": true
+      }
+    ],
+    "categories": [
+      {
+        "id": "4f43f8e0-4d92-498a-9050-aa9cc7bb479e",
+        "name": "Corn dogs 핫도그",
+        "items": [
+          {
+            "id": "e6a98830-7108-4c3e-a8a7-7ec0afb58783",
+            "name": "Mozzarella dog 치즈 핫도그",
+            "image": "photos/mozzarella.png",
+            "price": 650,
+            "visible": true,
+            "groupIds": [
+              "d2a1e963-6503-4e51-be63-5d873726489a",
+              "b501d2f5-9b18-4042-9115-98df35c0e136",
+              "19fac0f5-5940-4025-8991-d3bb3479b874"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "molluscs",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:02.707Z",
+            "categoryId": "4f43f8e0-4d92-498a-9050-aa9cc7bb479e",
+            "description": "Nothing inside but mozzarella. This is the one that stretches.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "8f858109-6c74-4568-ba91-3e3ac142f5fa",
+            "name": "Half & half dog 반반 핫도그",
+            "image": "photos/half-half.png",
+            "price": 650,
+            "visible": true,
+            "groupIds": [
+              "d2a1e963-6503-4e51-be63-5d873726489a",
+              "b501d2f5-9b18-4042-9115-98df35c0e136",
+              "19fac0f5-5940-4025-8991-d3bb3479b874"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "molluscs",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:02.720Z",
+            "categoryId": "4f43f8e0-4d92-498a-9050-aa9cc7bb479e",
+            "description": "Mozzarella on top, beef frank below.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "c4dc8c86-3359-48d2-8171-eaad3e252bb0",
+            "name": "Potato dog 감자 핫도그",
+            "image": "photos/potato.png",
+            "price": 750,
+            "visible": true,
+            "groupIds": [
+              "097777e9-b299-4a68-bd11-fb90731ab70d",
+              "b501d2f5-9b18-4042-9115-98df35c0e136",
+              "19fac0f5-5940-4025-8991-d3bb3479b874"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "molluscs",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:02.726Z",
+            "categoryId": "4f43f8e0-4d92-498a-9050-aa9cc7bb479e",
+            "description": "Rolled in potato cubes that fry into the crust.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "e202038e-466f-46c2-aad0-713be503983d",
+            "name": "Ramyeon dog 라면 핫도그",
+            "image": "photos/ramyeon.png",
+            "price": 725,
+            "visible": true,
+            "groupIds": [
+              "097777e9-b299-4a68-bd11-fb90731ab70d",
+              "b501d2f5-9b18-4042-9115-98df35c0e136",
+              "19fac0f5-5940-4025-8991-d3bb3479b874"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "molluscs",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:02.732Z",
+            "categoryId": "4f43f8e0-4d92-498a-9050-aa9cc7bb479e",
+            "description": "Crushed ramyeon noodles for a coat. The loudest one.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "71afabe7-72b5-4d98-a800-3ffe39e7d99b",
+            "name": "Squid ink dog 먹물 핫도그",
+            "image": "photos/squid-ink.png",
+            "price": 750,
+            "visible": true,
+            "groupIds": [
+              "097777e9-b299-4a68-bd11-fb90731ab70d",
+              "b501d2f5-9b18-4042-9115-98df35c0e136",
+              "19fac0f5-5940-4025-8991-d3bb3479b874"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:02.737Z",
+            "categoryId": "4f43f8e0-4d92-498a-9050-aa9cc7bb479e",
+            "description": "Black batter, white cheese.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "afc44776-3bef-464a-a18e-80388ed74a36",
+            "name": "Three-dog box 핫도그 세트",
+            "image": "photos/box.png",
+            "price": 1850,
+            "visible": true,
+            "groupIds": [
+              "846dec71-42cb-45b0-81f8-6489fb444d01",
+              "2f6c2c75-44f5-4b27-a875-0238465861f8",
+              "5e4d4735-712f-4376-a496-9f174a94c214",
+              "19fac0f5-5940-4025-8991-d3bb3479b874"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "molluscs",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:02.743Z",
+            "categoryId": "4f43f8e0-4d92-498a-9050-aa9cc7bb479e",
+            "description": "Any three, boxed, with sugar on.",
+            "dietaryTags": [],
+            "maxQuantity": 6,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T17:11:02.682Z",
+        "description": "Rice-flour batter, on a stick, fried when you order."
+      },
+      {
+        "id": "3dc72b0c-0e8c-4f3b-ba51-cdd402ba5d87",
+        "name": "Tteokbokki 떡볶이",
+        "items": [
+          {
+            "id": "3245a0f2-345d-4acc-afef-cbd9ea0b01ea",
+            "name": "Tteokbokki 떡볶이",
+            "image": "photos/tteokbokki.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "764a1186-3092-4fae-9e3b-cc33a4d82138",
+              "17b07965-2e5c-4dca-af55-6c26de322f43"
+            ],
+            "variants": [
+              {
+                "id": "b9ab160e-8e1e-491b-bcb9-164854945cf8",
+                "name": "For one",
+                "price": 950,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "56b4ac91-ce05-4541-b19d-e99617617003",
+                "name": "To share",
+                "price": 1650,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:02.751Z",
+            "categoryId": "3dc72b0c-0e8c-4f3b-ba51-cdd402ba5d87",
+            "description": "The red one: gochujang, gochugaru, anchovy broth.",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "ffe492d2-1312-4867-aa06-5966421d7c61",
+            "name": "Rosé tteokbokki 로제 떡볶이",
+            "image": "photos/rose.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "764a1186-3092-4fae-9e3b-cc33a4d82138",
+              "17b07965-2e5c-4dca-af55-6c26de322f43"
+            ],
+            "variants": [
+              {
+                "id": "04c29395-ddfd-446e-86eb-f215a735df1f",
+                "name": "For one",
+                "price": 1150,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "7b287682-7959-4060-a20b-0ba1ba57d2a5",
+                "name": "To share",
+                "price": 1950,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:02.758Z",
+            "categoryId": "3dc72b0c-0e8c-4f3b-ba51-cdd402ba5d87",
+            "description": "Gochujang and cream, with bacon. Gentler, richer.",
+            "dietaryTags": [],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "4714f914-b89e-429c-9bc4-f3fd3cb62086",
+            "name": "Soy tteokbokki 간장 떡볶이",
+            "image": "photos/soy.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "17b07965-2e5c-4dca-af55-6c26de322f43"
+            ],
+            "variants": [
+              {
+                "id": "b9f64b86-cbfa-4e2d-a27c-0df0775269c5",
+                "name": "For one",
+                "price": 1050,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "f00be76d-7550-466e-9c35-17483dd3c51d",
+                "name": "To share",
+                "price": 1850,
+                "available": false,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "fish",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:02.764Z",
+            "categoryId": "3dc72b0c-0e8c-4f3b-ba51-cdd402ba5d87",
+            "description": "Soy, beef and mushrooms. No chili at all.",
+            "dietaryTags": [],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T17:11:02.686Z",
+        "description": "Chewy rice cakes simmered in sauce, with fish cake and scallion."
+      },
+      {
+        "id": "d4f82122-dd87-46e5-b71c-98ee6cbdfa42",
+        "name": "Gimbap & mandu 김밥 · 만두",
+        "items": [
+          {
+            "id": "ad5df2e5-527a-4d6e-9f1b-4fdf9eaa1c1a",
+            "name": "Bulgogi gimbap 불고기 김밥",
+            "image": "photos/gimbap-bulgogi.png",
+            "price": 1050,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:02.770Z",
+            "categoryId": "d4f82122-dd87-46e5-b71c-98ee6cbdfa42",
+            "description": "Soy-marinated beef, spinach, carrot, egg and yellow radish.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "524097aa-1af3-4d8c-a28c-281d9dd95bf5",
+            "name": "Tuna mayo gimbap 참치 김밥",
+            "image": "photos/gimbap-tuna.png",
+            "price": 975,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:02.775Z",
+            "categoryId": "d4f82122-dd87-46e5-b71c-98ee6cbdfa42",
+            "description": "Tuna and mayo wrapped in a perilla leaf.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "fd9ffbf1-9ee1-493a-ba89-9de3da1bbacf",
+            "name": "Vegetable gimbap 야채 김밥",
+            "image": null,
+            "price": 875,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": false,
+            "updatedAt": "2026-12-22T17:11:02.880Z",
+            "categoryId": "d4f82122-dd87-46e5-b71c-98ee6cbdfa42",
+            "description": "Spinach, carrot, burdock, cucumber, egg, yellow radish.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "448a470f-e298-424e-92e6-23e7a27c41b4",
+            "name": "Pork mandu 고기만두",
+            "image": "photos/mandu-pork.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "034eadde-ee9f-4e03-ace5-5043d0e7ac96"
+            ],
+            "variants": [
+              {
+                "id": "658c97b9-401a-45c0-ab97-11e739def41e",
+                "name": "6 pieces",
+                "price": 850,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "7b617555-28c4-4d09-9610-59c960e22e22",
+                "name": "10 pieces",
+                "price": 1275,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:02.785Z",
+            "categoryId": "d4f82122-dd87-46e5-b71c-98ee6cbdfa42",
+            "description": "Pork, chive and glass noodle, with soy and vinegar.",
+            "dietaryTags": [],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "0ac96e3e-ca87-40e7-9689-f735b8f7a284",
+            "name": "Kimchi mandu 김치만두",
+            "image": "photos/mandu-kimchi.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "034eadde-ee9f-4e03-ace5-5043d0e7ac96"
+            ],
+            "variants": [
+              {
+                "id": "112ec181-671d-4686-ad3f-892408497c19",
+                "name": "6 pieces",
+                "price": 875,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "b76f5ab2-0f41-429c-8ab4-d54204433105",
+                "name": "10 pieces",
+                "price": 1300,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:02.790Z",
+            "categoryId": "d4f82122-dd87-46e5-b71c-98ee6cbdfa42",
+            "description": "The same fold with chopped kimchi. Some heat.",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T17:11:02.690Z",
+        "description": "Rolled and folded every morning."
+      },
+      {
+        "id": "3768e33f-8382-4692-86c6-12950e231698",
+        "name": "Fried chicken cups 컵치킨",
+        "items": [
+          {
+            "id": "55525adf-0fbd-4069-94f1-3988f51d132a",
+            "name": "Yangnyeom chicken 양념치킨",
+            "image": "photos/chicken-yangnyeom.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "764a1186-3092-4fae-9e3b-cc33a4d82138",
+              "802b292c-6f2d-44f8-921f-98dc2d20d975",
+              "419f8673-42f9-4420-b8f9-a09b68492fb8"
+            ],
+            "variants": [
+              {
+                "id": "15c479c5-3d82-4cd5-aad5-84ae491f6ad1",
+                "name": "Cup",
+                "price": 895,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "bd99b3e1-d6b8-48da-ab2c-3d7d4971ba8c",
+                "name": "Bucket",
+                "price": 1895,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "peanuts",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:02.796Z",
+            "categoryId": "3768e33f-8382-4692-86c6-12950e231698",
+            "description": "Sticky, sweet and red, with crushed peanuts.",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "2b2071ab-4bb0-49c7-944d-c1c175b51dd2",
+            "name": "Soy garlic chicken 간장치킨",
+            "image": "photos/chicken-soy.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "802b292c-6f2d-44f8-921f-98dc2d20d975",
+              "419f8673-42f9-4420-b8f9-a09b68492fb8"
+            ],
+            "variants": [
+              {
+                "id": "015c4bb1-6271-4b0f-9e85-a94f83b34b8d",
+                "name": "Cup",
+                "price": 895,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "c0f4d842-cb69-41f9-99ce-60086636627b",
+                "name": "Bucket",
+                "price": 1895,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:02.802Z",
+            "categoryId": "3768e33f-8382-4692-86c6-12950e231698",
+            "description": "Brushed, not drowned, so it stays crisp.",
+            "dietaryTags": [],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "591c9088-1b8d-47fa-9d95-436ed005cbf6",
+            "name": "Plain fried chicken 후라이드치킨",
+            "image": "photos/chicken-plain.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "802b292c-6f2d-44f8-921f-98dc2d20d975",
+              "419f8673-42f9-4420-b8f9-a09b68492fb8"
+            ],
+            "variants": [
+              {
+                "id": "49562dea-89e4-411b-84fc-00f88be505a3",
+                "name": "Cup",
+                "price": 825,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "db479005-1c91-4c99-936b-da97f4e5c7a0",
+                "name": "Bucket",
+                "price": 1795,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:02.808Z",
+            "categoryId": "3768e33f-8382-4692-86c6-12950e231698",
+            "description": "Salt, pepper, crunch.",
+            "dietaryTags": [],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T17:11:02.693Z",
+        "description": "Boneless thigh, fried twice, in a cup you can walk with."
+      },
+      {
+        "id": "3a829cbb-ac8b-4caf-82c9-d6fae60a8fdf",
+        "name": "Skewers 꼬치",
+        "items": [
+          {
+            "id": "42eef864-1d4f-44a6-ba42-928c2ad409cf",
+            "name": "Fish cake skewer 어묵꼬치",
+            "image": "photos/fishcake.png",
+            "price": 350,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "may_contain"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:02.813Z",
+            "categoryId": "3a829cbb-ac8b-4caf-82c9-d6fae60a8fdf",
+            "description": "Folded on the stick, in hot anchovy broth.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "ea3bbe9e-767a-40a1-a3c1-506097df4943",
+            "name": "Sotteok sotteok 소떡소떡",
+            "image": "photos/sotteok.png",
+            "price": 525,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:02.817Z",
+            "categoryId": "3a829cbb-ac8b-4caf-82c9-d6fae60a8fdf",
+            "description": "Sausage, rice cake, sausage, rice cake. Sweet chili glaze.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "3826f708-c304-4042-a3f6-bdf57b13a0a8",
+            "name": "Chicken skewer 닭꼬치",
+            "image": "photos/dakkochi.png",
+            "price": 595,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:02.821Z",
+            "categoryId": "3a829cbb-ac8b-4caf-82c9-d6fae60a8fdf",
+            "description": "Charred thigh and scallion, brushed with soy.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T17:11:02.697Z",
+        "description": "One stick, one hand."
+      },
+      {
+        "id": "71f7e18b-4cd8-4929-b5ff-9caf443516b6",
+        "name": "Sweet 간식",
+        "items": [
+          {
+            "id": "4d50312d-df0e-4aa0-b2bb-f96825ea9856",
+            "name": "Hotteok 호떡",
+            "image": "photos/hotteok.png",
+            "price": 450,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "peanuts",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:02.826Z",
+            "categoryId": "71f7e18b-4cd8-4929-b5ff-9caf443516b6",
+            "description": "A pan-fried pancake with brown sugar, cinnamon and seeds melted inside.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "6a2f767e-88b0-45ff-8dc9-087bcaa2b0cd",
+            "name": "Bungeoppang 붕어빵",
+            "image": "photos/bungeoppang.png",
+            "price": 650,
+            "visible": true,
+            "groupIds": [
+              "80027911-cab4-407a-9d88-7e8dc79b56b6"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:02.831Z",
+            "categoryId": "71f7e18b-4cd8-4929-b5ff-9caf443516b6",
+            "description": "Three little fish. No fish in them.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T17:11:02.700Z",
+        "description": "Hot off the iron."
+      },
+      {
+        "id": "f9268a66-a590-4be9-a72c-1e9caa23eab3",
+        "name": "Drinks 음료",
+        "items": [
+          {
+            "id": "ff298b6f-4f95-4679-9f23-14546a83bcb7",
+            "name": "Yuja ade 유자에이드",
+            "image": "photos/yuja.jpg",
+            "price": 495,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:02.836Z",
+            "categoryId": "f9268a66-a590-4be9-a72c-1e9caa23eab3",
+            "description": "Yuja citrus, honey, soda.",
+            "dietaryTags": [
+              "vegetarian",
+              "dairy_free"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "943092ff-8ff9-4d36-a238-f3914e67bac5",
+            "name": "Banana milk 바나나우유",
+            "image": "photos/banana.jpg",
+            "price": 395,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:02.840Z",
+            "categoryId": "f9268a66-a590-4be9-a72c-1e9caa23eab3",
+            "description": "",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "67325d0e-831d-48ab-a7bc-4765198c0725",
+            "name": "Sikhye 식혜",
+            "image": "photos/sikhye.jpg",
+            "price": 425,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:02.844Z",
+            "categoryId": "f9268a66-a590-4be9-a72c-1e9caa23eab3",
+            "description": "Cold, sweet rice drink with rice at the bottom.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "5f10c924-c5f9-45de-a4e1-54fa7ad1f92c",
+            "name": "Iced barley tea 보리차",
+            "image": null,
+            "price": 295,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:02.848Z",
+            "categoryId": "f9268a66-a590-4be9-a72c-1e9caa23eab3",
+            "description": "",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "f3fa06aa-fd5e-405f-aaf3-e43870b124c9",
+            "name": "Bottled water 생수",
+            "image": null,
+            "price": 250,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T17:11:02.852Z",
+            "categoryId": "f9268a66-a590-4be9-a72c-1e9caa23eab3",
+            "description": "",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T17:11:02.704Z",
+        "description": ""
+      }
+    ],
+    "dietaryTags": [
+      {
+        "code": "vegetarian",
+        "label": "Vegetarian",
+        "usedBy": 6,
+        "builtin": true
+      },
+      {
+        "code": "vegan",
+        "label": "Vegan",
+        "usedBy": 3,
+        "builtin": true
+      },
+      {
+        "code": "gluten_free",
+        "label": "Gluten-free",
+        "usedBy": 1,
+        "builtin": true
+      },
+      {
+        "code": "dairy_free",
+        "label": "Dairy-free",
+        "usedBy": 1,
+        "builtin": true
+      },
+      {
+        "code": "halal",
+        "label": "Halal",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "kosher",
+        "label": "Kosher",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "spicy",
+        "label": "Spicy",
+        "usedBy": 3,
+        "builtin": true
+      }
+    ],
+    "nextOpening": "2026-12-23T05:00:00.000Z",
+    "modifierGroups": [
+      {
+        "id": "17b07965-2e5c-4dca-af55-6c26de322f43",
+        "max": 4,
+        "min": 0,
+        "name": "Add to the pan",
+        "usedBy": 3,
+        "options": [
+          {
+            "id": "25e23f3d-f6e9-44f6-a9a7-953f7256c0c6",
+            "name": "Melted mozzarella",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 250,
+            "availableAgainAt": null
+          },
+          {
+            "id": "7338442a-d80d-4231-a654-4218ac158a58",
+            "name": "Boiled egg",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 150,
+            "availableAgainAt": null
+          },
+          {
+            "id": "848e3dd8-ea7e-4ac9-85f0-9d7f41c8d2c3",
+            "name": "Fried mandu (2)",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 250,
+            "availableAgainAt": null
+          },
+          {
+            "id": "cdd72e23-a155-4500-b9ef-1fb9b08a571c",
+            "name": "Ramyeon noodles",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 250,
+            "availableAgainAt": null
+          },
+          {
+            "id": "a3b61165-ae36-4ae4-ada3-d84d80e2c278",
+            "name": "Extra fish cake",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 200,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T17:11:02.645Z",
+        "description": "Up to four."
+      },
+      {
+        "id": "d2a1e963-6503-4e51-be63-5d873726489a",
+        "max": 1,
+        "min": 1,
+        "name": "Coat",
+        "usedBy": 2,
+        "options": [
+          {
+            "id": "96d7c87e-f89e-4718-a3bf-3ed350cf20e9",
+            "name": "Panko crumbs",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "62f4fd93-4c1c-4507-8efc-1eef0eefb3af",
+            "name": "Potato cubes",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 100,
+            "availableAgainAt": null
+          },
+          {
+            "id": "e4f60f14-d69a-4edf-859b-2335908f68c1",
+            "name": "Crushed ramyeon",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T17:11:02.626Z",
+        "description": "What it is rolled in before the fryer."
+      },
+      {
+        "id": "034eadde-ee9f-4e03-ace5-5043d0e7ac96",
+        "max": 1,
+        "min": 1,
+        "name": "Cooked",
+        "usedBy": 2,
+        "options": [
+          {
+            "id": "9f404ef9-42d3-4255-be5e-359f061b6ba0",
+            "name": "Steamed 찐만두",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "c4ce71eb-a390-483a-9701-83d5894b8de1",
+            "name": "Pan-fried 군만두",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T17:11:02.650Z",
+        "description": ""
+      },
+      {
+        "id": "19fac0f5-5940-4025-8991-d3bb3479b874",
+        "max": 3,
+        "min": 0,
+        "name": "Dip",
+        "usedBy": 6,
+        "options": [
+          {
+            "id": "57374e3a-ff97-482f-9540-9b259db51004",
+            "name": "Ketchup",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "595f606b-7ead-4cde-9c93-be0b24c23e65",
+            "name": "Honey mustard",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          },
+          {
+            "id": "f40582fd-33da-4278-b46d-4a4caf0a1e1c",
+            "name": "Gochujang mayo",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "caccaf76-d1ae-4ebe-91a0-5c3035b75a46",
+            "name": "Sweet chili",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          },
+          {
+            "id": "162557fc-36bd-4e8f-9ff0-f0773bc9a7bb",
+            "name": "Condensed milk",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T17:11:02.635Z",
+        "description": "On the side, up to three."
+      },
+      {
+        "id": "419f8673-42f9-4420-b8f9-a09b68492fb8",
+        "max": 2,
+        "min": 0,
+        "name": "Dip",
+        "usedBy": 3,
+        "options": [
+          {
+            "id": "21d8377a-48c2-4c8f-8d9b-cba23cf7db31",
+            "name": "Gochujang mayo",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "10c4b2c9-e6ee-4fc7-948c-afed43840345",
+            "name": "Honey mustard",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          },
+          {
+            "id": "afb813a7-fb16-4df0-aa1c-7ef93aa03f9a",
+            "name": "Ranch",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T17:11:02.654Z",
+        "description": "Up to two."
+      },
+      {
+        "id": "b501d2f5-9b18-4042-9115-98df35c0e136",
+        "max": 1,
+        "min": 1,
+        "name": "Dust",
+        "usedBy": 5,
+        "options": [
+          {
+            "id": "5c224263-2dd2-451c-9a53-754f9d3e7458",
+            "name": "Sugar",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "3769a47f-b0b7-4f64-ad47-4d4fc864849c",
+            "name": "Cinnamon sugar",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "e4709a89-6638-41b2-8e3d-96be5b7b7c86",
+            "name": "Cheese powder",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          },
+          {
+            "id": "967e9f43-3099-49e7-823c-d18dbcb34cc0",
+            "name": "No dust",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T17:11:02.631Z",
+        "description": "Goes on while it is still hot."
+      },
+      {
+        "id": "097777e9-b299-4a68-bd11-fb90731ab70d",
+        "max": 1,
+        "min": 1,
+        "name": "Filling",
+        "usedBy": 3,
+        "options": [
+          {
+            "id": "d1a20d32-b08b-4794-b7e8-c78e12096a41",
+            "name": "All mozzarella",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "fbebc25f-b0f2-4c38-a5ae-af9e475cd775",
+            "name": "Half mozzarella, half beef frank",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "726ac1cc-74ec-45d9-97f5-3e00bdd4a35c",
+            "name": "Beef frank",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T17:11:02.617Z",
+        "description": ""
+      },
+      {
+        "id": "846dec71-42cb-45b0-81f8-6489fb444d01",
+        "max": 1,
+        "min": 1,
+        "name": "First dog",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "0bd5ae88-ccc0-4509-adb9-c83af496a24d",
+            "name": "Mozzarella",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "d89e6390-6262-4d4f-a958-81b750829a59",
+            "name": "Half & half",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "88f467bc-8a1d-497e-9f5d-922c907bb199",
+            "name": "Potato",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "8ce9c4b6-3a3a-46e5-96f1-2c06b5175d40",
+            "name": "Ramyeon",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          },
+          {
+            "id": "4d668bca-c04b-48d7-9446-77ad041d3221",
+            "name": "Squid ink",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T17:11:02.667Z",
+        "description": ""
+      },
+      {
+        "id": "764a1186-3092-4fae-9e3b-cc33a4d82138",
+        "max": 1,
+        "min": 1,
+        "name": "Heat",
+        "usedBy": 3,
+        "options": [
+          {
+            "id": "95fa4a8d-bc1d-42cd-989c-90903413ae1f",
+            "name": "Mild 순한맛",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "f50e3a5a-4511-4400-b566-66dfdb37068f",
+            "name": "Medium 보통맛",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "7f8fb6bd-91b3-4c2f-b1be-542b39d555b8",
+            "name": "Hot 매운맛",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "d0a4b58e-70f5-459b-a9cb-42fb8f74fecc",
+            "name": "Very hot 아주 매운맛",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T17:11:02.641Z",
+        "description": ""
+      },
+      {
+        "id": "80027911-cab4-407a-9d88-7e8dc79b56b6",
+        "max": 1,
+        "min": 1,
+        "name": "Inside",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "0e5f6694-618b-4b53-916e-288d3108a12c",
+            "name": "Sweet red bean 팥",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "29e6b4a6-7e64-4859-9057-db89937492de",
+            "name": "Custard 슈크림",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T17:11:02.663Z",
+        "description": ""
+      },
+      {
+        "id": "802b292c-6f2d-44f8-921f-98dc2d20d975",
+        "max": 1,
+        "min": 0,
+        "name": "On the side",
+        "usedBy": 3,
+        "options": [
+          {
+            "id": "9299978b-41e3-4118-baa3-d397aaf6db28",
+            "name": "Pickled radish 치킨무",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 150,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T17:11:02.659Z",
+        "description": ""
+      },
+      {
+        "id": "2f6c2c75-44f5-4b27-a875-0238465861f8",
+        "max": 1,
+        "min": 1,
+        "name": "Second dog",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "3afca779-9057-430f-a722-039e98ba5dd1",
+            "name": "Mozzarella",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "f47078ba-d849-429b-9b91-0f7531b56199",
+            "name": "Half & half",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "0cc1bdc8-2a56-4ee8-b46b-21396d643841",
+            "name": "Potato",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "37e571b7-82e4-44ea-a209-81bcecca4c6d",
+            "name": "Ramyeon",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          },
+          {
+            "id": "9095ad2e-e51d-47c5-9e04-cb12de998787",
+            "name": "Squid ink",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T17:11:02.672Z",
+        "description": ""
+      },
+      {
+        "id": "5e4d4735-712f-4376-a496-9f174a94c214",
+        "max": 1,
+        "min": 1,
+        "name": "Third dog",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "2721159a-0197-437a-9300-ce9a565998c7",
+            "name": "Mozzarella",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "4e95b7bd-7797-4127-9662-d56d527431bf",
+            "name": "Half & half",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "cc75fd28-bdc2-4ce6-9ea3-6b3534d85f7a",
+            "name": "Potato",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "a3466248-9456-4c45-9888-d689931d9763",
+            "name": "Ramyeon",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          },
+          {
+            "id": "329501aa-4791-48c7-a76f-c28cd4a5c69f",
+            "name": "Squid ink",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T17:11:02.677Z",
+        "description": ""
+      }
+    ]
+  },
+  "settings": {
+    "businessName": "Jjuk",
+    "phone": "+14045550158",
+    "email": "hello@jjuk.example",
+    "addressLine1": "88 Tarp Alley",
+    "addressLine2": null,
+    "locality": "Atlanta",
+    "region": "GA",
+    "postcode": "30312",
+    "countryCode": "US",
+    "currency": "USD",
+    "locale": "en-US",
+    "timeZone": "America/New_York",
+    "taxMode": "exclusive",
+    "taxRatePpm": 89000,
+    "taxLabel": "Sales tax",
+    "taxDeliveryFee": false,
+    "acceptanceMode": "manual",
+    "acceptanceExpiryMinutes": 10,
+    "emailRequired": true,
+    "pickupEnabled": true,
+    "pickupPrepMinutes": 10,
+    "pickupMinimum": 0,
+    "deliveryEnabled": true,
+    "deliveryPrepMinutes": 35,
+    "laterTodayEnabled": true,
+    "scheduledDaysAhead": 3,
+    "slotMinutes": 15,
+    "slotCapacity": null,
+    "maxLines": 30,
+    "maxQuantityPerLine": 50,
+    "maxItemsPerOrder": 200,
+    "maxOpenOrdersPerPhone": 3,
+    "ordersPerHourCap": 200,
+    "retentionDays": 90,
+    "trackingAccessDays": 7
+  },
+  "configuration": {
+    "hours": {
+      "opening": [
+        {
+          "opens": "11:30",
+          "closes": "22:00",
+          "weekday": 2
+        },
+        {
+          "opens": "11:30",
+          "closes": "22:00",
+          "weekday": 3
+        },
+        {
+          "opens": "11:30",
+          "closes": "23:00",
+          "weekday": 4
+        },
+        {
+          "opens": "11:30",
+          "closes": "01:00",
+          "weekday": 5
+        },
+        {
+          "opens": "11:30",
+          "closes": "01:00",
+          "weekday": 6
+        },
+        {
+          "opens": "12:00",
+          "closes": "21:00",
+          "weekday": 7
+        }
+      ],
+      "ordering": [
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 1
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 2
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 3
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 4
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 5
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 6
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 7
+        }
+      ]
+    },
+    "closures": [],
+    "deliveryZones": [
+      {
+        "id": "7b61e0b6-c834-4cb0-bac6-f0fc0f5d65bd",
+        "fee": 299,
+        "name": "Old Fourth Ward",
+        "active": true,
+        "minimum": 1500,
+        "freeOver": 4000,
+        "postcodes": [],
+        "updatedAt": "2026-12-22T17:11:02.580Z"
+      },
+      {
+        "id": "6b91831d-39b3-4028-aefd-bd4c2aa5fb67",
+        "fee": 349,
+        "name": "Inman Park",
+        "active": true,
+        "minimum": 1800,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "30307"
+          }
+        ],
+        "updatedAt": "2026-12-22T17:11:02.588Z"
+      },
+      {
+        "id": "29321459-02e0-4ba6-819f-f52832bb32c4",
+        "fee": 499,
+        "name": "East Atlanta",
+        "active": true,
+        "minimum": 2500,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "30316"
+          }
+        ],
+        "updatedAt": "2026-12-22T17:11:02.596Z"
+      },
+      {
+        "id": "8f68ba65-149d-4595-ba01-f852e8cc9d4d",
+        "fee": 549,
+        "name": "West End",
+        "active": false,
+        "minimum": 3000,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "30310"
+          }
+        ],
+        "updatedAt": "2026-12-22T17:11:02.601Z"
+      }
+    ],
+    "paymentMethods": [
+      {
+        "code": "cash",
+        "kind": "offline",
+        "pickup": true,
+        "enabled": true,
+        "delivery": true,
+        "available": true
+      },
+      {
+        "code": "card_in_person",
+        "kind": "offline",
+        "pickup": true,
+        "enabled": true,
+        "delivery": true,
+        "available": true
+      },
+      {
+        "code": "online",
+        "kind": "online",
+        "pickup": true,
+        "enabled": false,
+        "delivery": true,
+        "available": false
+      }
+    ]
+  }
+}
