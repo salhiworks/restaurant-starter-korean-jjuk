@@ -1,10 +1,10 @@
 {
   "$comment": "Pins the Restaurant & Ordering Engine this website was built and tested with. Change it only together with package.json, then run npm run verify-engine.",
   "package": "@profitstudio/restaurant-engine",
-  "version": "1.0.0-beta.1",
+  "version": "1.0.0-beta.2",
   "schemaVersion": "1.0.0-beta.1",
   "starterId": "korean-jjuk",
-  "tarballSha256": "b56c56d2d08bcce7565835b206a8949c91fb3eaff67ead5871a951fea125639c",
+  "tarballSha256": "5fbaf02bad1e856607ba3f48413ffd50435d724a2ac307d7354421a6bb9e4f01",
   "modes": [
     "preview",
     "demo",

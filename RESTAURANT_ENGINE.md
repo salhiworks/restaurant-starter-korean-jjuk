@@ -56,7 +56,7 @@ menu changes and published website edits made here are removed.
   items their pictures.
 - `public/photos/`: the pictures (AI illustrations for the demo; see
   `PHOTOS.md`).
-- `package.json`: the engine version this starter is pinned to, exactly (`1.0.0-beta.1`, from npm).
+- `package.json`: the engine version this starter is pinned to, exactly (`1.0.0-beta.2`, from npm).
 - `tests/`: `npm test` (content schema, business data, fictional data, the
   three builds); `scripts/check-secrets.mjs`: `npm run check:secrets`.
 

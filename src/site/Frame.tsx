@@ -141,7 +141,7 @@ export function Frame({ path, children }: { path: string; children: ReactNode })
 
         <footer className="foot">
           <div className="foot-in">
-            <p className="foot-name">{name}</p>
+            <p className={`foot-name${name.length > 8 ? ' is-long' : ''}${/\S{13,}/.test(name) ? ' long-word' : ''}`}>{name}</p>
             <div className="foot-col">
               {place && <p>{place}</p>}
               {a && <address>{a.line1}{a.line2 ? `, ${a.line2}` : ''}<br />{[a.locality, a.region].filter(Boolean).join(', ')} {a.postcode}</address>}

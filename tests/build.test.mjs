@@ -96,7 +96,7 @@ describe('production build', () => {
     assert.match(b.log, /production build checked: no demo engine, no secret-shaped strings/);
   });
 
-  test('the storefront loads no sign-in code; the dashboard chunk holds it (engine 1.0.0-beta.1, E-8)', () => {
+  test('the storefront loads no sign-in code; the dashboard chunk holds it (engine 1.0.0-beta.2, E-8)', () => {
     const html = read(b.dir, 'index.html');
     const entry = /<script type="module"[^>]* src="\/assets\/([^"]+\.js)"/.exec(html)?.[1];
     assert.ok(entry, 'the entry script');

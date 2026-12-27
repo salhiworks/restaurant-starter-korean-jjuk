@@ -14,7 +14,7 @@ const siteEditor = { schema: JJUK_CONTENT, previewUrl: import.meta.env.BASE_URL 
 
 // The dashboard and its connection load together, on this page only: in production
 // `runtime.admin()` brings Supabase Auth, Realtime and Storage, which the storefront
-// pages never download (engine 1.0.0-beta.1). Pictures go to the project's Storage
+// pages never download (engine 1.0.0-beta.2). Pictures go to the project's Storage
 // bucket in production (owners only; the database and the bucket's policies decide)
 // and stay in this browser in the demo.
 const Dashboard = lazy(async () => {

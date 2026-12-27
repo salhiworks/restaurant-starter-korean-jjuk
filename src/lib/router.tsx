@@ -9,6 +9,8 @@ export function navigate(to: string, replace = false) {
   // scrolls to it; a secret (#t=…) or the dashboard's route (#/orders) is still a new page.
   if (!/#[A-Za-z][\w-]*$/.test(to)) window.scrollTo({ top: 0 });
 }
+/** Told after every move inside the website (also to a place on the same page). */
+export function onNavigate(l: () => void) { listeners.add(l); window.addEventListener('popstate', l); return () => { listeners.delete(l); window.removeEventListener('popstate', l); }; }
 export function usePath(): string {
   const [path, setPath] = useState(location.pathname);
   useEffect(() => {

@@ -377,3 +377,9 @@ main { flex: 1; } main > .page { min-height: 62svh; }
 .admin-unavailable .main { max-width: 640px; margin: 0 auto; padding: 72px 24px; display: grid; gap: 16px; }
 /* The dashboard keeps its own type: this website's faces and weights stay on the website. */
 .rte-admin { font-weight: 400; }
+
+/* A long name is set smaller and wraps between its words, so it is never cut and the buttons keep their place. Shorter names look the same as before. */
+.foot-name.is-long { font-size: clamp(34px, 3vw, 56px); line-height: .9; }
+
+/* One very long word: a little smaller, so it stays in one piece. */
+.foot-name.long-word { font-size: clamp(30px, 2.6vw, 48px); }
